@@ -1,0 +1,15 @@
+
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+.DS_Store
+
+# TypeScript build output
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
